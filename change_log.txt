@@ -1,0 +1,1 @@
+Fri Dec  4 19:37:29 KST 2026: Changed private.sh permissions to 500 (owner read and execute only).
